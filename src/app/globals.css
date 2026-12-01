@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Sans:wght@400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin:0; background:#f6f7f5; color:#17231e; font-family:'DM Sans',sans-serif; }
+.arabic { font-family:'Amiri',serif; direction:rtl; }
+button, input, textarea, select { font:inherit; }
+::selection { background:#c9e6d7; }

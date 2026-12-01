@@ -1,0 +1,1 @@
+Practice component lives in src/app/latihan/[level]/Practice.tsx
